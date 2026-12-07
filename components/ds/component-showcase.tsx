@@ -129,10 +129,10 @@ export function ComponentShowcase() {
           <div className="space-y-1.5">
             <Label htmlFor="line">Product line</Label>
             <Select>
-              <SelectTrigger id="line">
+              <SelectTrigger id="line" className="w-full">
                 <SelectValue placeholder="Select a line" />
               </SelectTrigger>
-              <SelectContent>
+              <SelectContent alignItemWithTrigger={false}>
                 <SelectItem value="ac">AC MC Cable</SelectItem>
                 <SelectItem value="hc">Healthcare MC Cable</SelectItem>
                 <SelectItem value="fa">Fire Alarm MC Cable</SelectItem>
